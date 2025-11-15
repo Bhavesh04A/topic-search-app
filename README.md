@@ -1,6 +1,16 @@
-# Topic Search – Frontend Developer Internship Assignment
+# 📚 TOTLE Topic Search App (Frontend Assignment)
 
-A React + Vite application for TOTLE's catalogue challenge: a searchable, filterable topic list with a fresh, modern UI.
+A fast, visually clean, and user-focused React + Vite app for exploring academic topics.  
+This project is part of the **TOTLE Frontend Developer Internship Round 1 Coding Submission**.
+
+---
+
+## 🚀 Project Overview
+
+- Browse and search through a curated list of academic topics.
+- Filter topics in real time with instant, case-insensitive search.
+- Enjoy a modern, minimal, and responsive interface tailored for excellent usability.
+- See clear, animated feedback for empty states and responsive design across devices.
 
 ---
 
@@ -9,61 +19,76 @@ A React + Vite application for TOTLE's catalogue challenge: a searchable, filter
 [GitHub Link](https://github.com/Bhavesh04A/topic-search-app)
 
 
-## Features
+## ✨ Features
 
-- **Instant Search:** Filter topics as you type (case-insensitive).
-- **Modern UI:** Responsive design with Tailwind CSS and custom Google Fonts (Inter, DM Sans).
-- **Animated Cards:** Topic cards smoothly grow and highlight on hover.
-- **Accessible & Clear:** Large font sizes, high contrast, and friendly empty state feedback.
-- **Error Handling:** "No topics found" displays for unmatched searches.
+- **🔍 Live Search**  
+  Instantly filter through topics as you type.
+
+- **🎨 Modern UI & Animations**  
+  Cards gently animate on hover using Tailwind CSS, with a custom color palette and Google Fonts (Inter, DM Sans).
+
+- **✅ Accessible by Design**  
+  Large readable fonts, intuitive layout, and accessible interaction states.
+
+- **✨ User Feedback**  
+  Friendly “No topics found” message when search yields no results.
 
 ---
 
 ## Setup Instructions
 
 1. **Clone this repository:**
-git clone [https://github.com/Bhavesh04A/topic-search-app](https://github.com/Bhavesh04A/topic-search-app)
+git clone [<your-repo-link>](https://github.com/Bhavesh04A/topic-search-app)
 cd topic-search-app
+
+text
 
 2. **Install dependencies:**
 npm install
 
-3. **Run the development server:**
+text
+
+3. **Start the development server:**
 npm run dev
 
-4. **Open [http://localhost:5173](http://localhost:5173) in your browser to view the app.**
-
----
-
-## Folder Structure
-
-
 text
-src/
-├─ assets/
-├─ components/
-│  └─ TopicSearch.jsx
-├─ styles/
-│  └─ fonts.css
-├─ App.jsx
-├─ index.css
-├─ main.jsx
-public/
-index.html
-tailwind.config.js
-vite.config.js
-README.md
+Then open [http://localhost:5173](http://localhost:5173) in your browser.
 
 ---
 
-## UI/UX Design Choices
+## 🧩 Code Highlights
 
-- **Color Palette:** Calming violet primary with emerald accent and slate backgrounds.
-- **Fonts:** Inter and DM Sans from Google Fonts for legible, professional appearance.
-- **Animations:** Card hover (scale & shadow) for modern, interactive feedback.
-- **Responsiveness:** Scales beautifully to mobile and desktop screens.
-- **Empty State:** Emoji and friendly message provided for unmatched queries.
+- **App.jsx**  
+Renders the `TopicSearch` component as the main UI.
+
+- **components/TopicSearch.jsx**  
+- Manages search state with React's `useState`.
+- Dynamically filters a local topics array.
+- Provides animated, accessible topic cards and empty-state handling.
+
+- **styles/fonts.css**  
+- Makes use of Google Fonts for a standout, professional look.
+
+- **tailwind.config.js**  
+- Customizes and optimizes Tailwind for the project’s color palette and fonts.
 
 ---
 
-**Built by Bhavesh Alawane for TOTLE's Frontend Developer Internship**
+## 🖼️ Demo Video
+
+A short walkthrough video (demo.mp4) is included, explaining the app’s main features and code structure.  
+You can also [view the video online](https://drive.google.com/file/d/1pW92OsUSZp3CNno94f7f2oSJ1WZdkSqe/view?usp=sharing) (if uploaded).
+
+---
+
+## 🔗 Project Repo
+
+[https://github.com/Bhavesh04A/topic-search-app](https://github.com/Bhavesh04A/topic-search-app)
+
+---
+
+## 👨‍💻 Developed By
+
+**Bhavesh Alawane**
+
+Frontend Developer & Problem Solver | [GitHub Profile](https://github.com/Bhavesh04A)
