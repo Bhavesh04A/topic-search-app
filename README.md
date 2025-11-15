@@ -4,6 +4,11 @@ A React + Vite application for TOTLE's catalogue challenge: a searchable, filter
 
 ---
 
+## Live Repository
+
+[GitHub Link](https://github.com/Bhavesh04A/topic-search-app)
+
+
 ## Features
 
 - **Instant Search:** Filter topics as you type (case-insensitive).
@@ -17,7 +22,7 @@ A React + Vite application for TOTLE's catalogue challenge: a searchable, filter
 ## Setup Instructions
 
 1. **Clone this repository:**
-git clone <your-repo-link>
+git clone [https://github.com/Bhavesh04A/topic-search-app](https://github.com/Bhavesh04A/topic-search-app)
 cd topic-search-app
 
 2. **Install dependencies:**
